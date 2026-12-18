@@ -1,5 +1,5 @@
 
-# Hi, I'm Ashwanth C 👋
+# Hi, I'm Ashwanth C
 
 ### Aspiring Cloud Engineer | Cloud Infrastructure | DevOps
 
